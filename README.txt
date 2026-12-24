@@ -45,7 +45,7 @@ have not been independently verified.
 Credits
 -------
 DetourKit and the native detour approach are adapted from Chronos
-by cyace84, with permission:
+by cyace84:
 
 https://github.com/Cyace84/sotf-chronos
 
