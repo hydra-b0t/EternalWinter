@@ -23,7 +23,7 @@ A Sons of the Forest mod that keeps the in-game season in Winter.
 
 ## Credits
 
-DetourKit and the native detour approach are adapted from [Chronos by cyace84](https://github.com/Cyace84/sotf-chronos), with permission.
+DetourKit and the native detour approach are adapted from [Chronos by cyace84](https://github.com/Cyace84/sotf-chronos).
 
 The original Chronos MIT license is included separately.
 
