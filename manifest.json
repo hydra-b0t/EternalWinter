@@ -1,0 +1,10 @@
+﻿{
+  "id": "EternalWinter",
+  "name": "EternalWinter",
+  "author": "hydra",
+  "version": "1.0.0",
+  "description": "Keeps the in-game season in Winter without intentionally changing day progression or clock speed.",
+  "loaderVersion": "0.8.6",
+  "type": "Mod",
+  "platform": "Client"
+}
