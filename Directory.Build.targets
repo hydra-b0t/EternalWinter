@@ -20,7 +20,7 @@
     
     <Target Name="CreateModDir" AfterTargets="Build" Condition="'$(Configuration)' == 'Release'">
         <PropertyGroup>
-            <BuildDir>$(SolutionDir)ReleaseBuild\</BuildDir>
+            <BuildDir>$(MSBuildProjectDirectory)\ReleaseBuild\</BuildDir>
             <BuildModDir>$(BuildDir)$(AssemblyName)</BuildModDir>
             
             <OutputAssemblyName>$(OutputPath)$(AssemblyName)</OutputAssemblyName>
@@ -39,7 +39,7 @@
     
     <Target Name="CreateZip" AfterTargets="CreateModDir" Condition="'$(Configuration)' == 'Release'">
         <PropertyGroup>
-            <BuildDir>$(SolutionDir)ReleaseBuild\</BuildDir>
+            <BuildDir>$(MSBuildProjectDirectory)\ReleaseBuild\</BuildDir>
             <BuildModDir>$(BuildDir)$(AssemblyName)</BuildModDir>
             <ZipFile>$(BuildDir)$(AssemblyName).zip</ZipFile>
         </PropertyGroup>

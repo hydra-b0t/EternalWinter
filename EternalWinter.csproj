@@ -1,6 +1,12 @@
+
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
+    <AssemblySearchPaths>{HintPathFromItem};{CandidateAssemblyFiles};{TargetFrameworkDirectory};{RawFileName}</AssemblySearchPaths>
     <TargetFramework>net6</TargetFramework>
+    <Version>2.1.0</Version>
+    <AssemblyVersion>2.1.0.0</AssemblyVersion>
+    <FileVersion>2.1.0.0</FileVersion>
+    <InformationalVersion>2.1.0</InformationalVersion>
     <ImplicitUsings>enable</ImplicitUsings>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <Nullable>enable</Nullable>
@@ -49,6 +55,9 @@
     <Reference Include="bolt.user">
       <HintPath>$(GameDir)\_RedLoader\Game\bolt.user.dll</HintPath>
     </Reference>
+    <Reference Include="UdpKit">
+      <HintPath>$(GameDir)\_RedLoader\Game\UdpKit.dll</HintPath>
+    </Reference>
     <Reference Include="Sons.Construction">
       <HintPath>$(GameDir)\_RedLoader\Game\Sons.Construction.dll</HintPath>
     </Reference>
@@ -91,5 +100,10 @@
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
     <None Remove="ReleaseBuild\**" />
+  </ItemGroup>
+  <ItemGroup><Compile Remove="Tools\Cpp2IL\**\*.cs" /></ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="LICENSE" LogicalName="EternalWinter.LICENSE" />
+    <EmbeddedResource Include="LICENSE-EternalWinter" LogicalName="EternalWinter.LICENSE-EternalWinter" />
   </ItemGroup>
 </Project>

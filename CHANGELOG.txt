@@ -1,0 +1,13 @@
+﻿EternalWinter v2.1.0
+
+- Added host-only multiplayer support.
+- Added dedicated server compatibility.
+- Removed the requirement for guests to install the mod.
+- Preserved native day progression and sleeping.
+- Restored natural snowfall and precipitation intensity.
+- Improved snow synchronization and persistence.
+- Improved season boundary handling.
+- Improved the enable/disable toggle.
+- Removed unused experimental code.
+
+Requires RedLoader 0.8.6.

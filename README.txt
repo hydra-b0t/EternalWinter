@@ -1,53 +1,51 @@
-﻿EternalWinter
-=============
+EternalWinter
 
-A Sons of the Forest mod that attempts to keep the in-game season
-permanently in Winter.
+Keep the world of Sons of the Forest in Winter, with natural weather and normal day progression.
 
 Features
---------
-- Overrides the game's season duration values.
-- Sets Spring, Summer and Autumn to 0.01 in-game days.
-- Sets Winter to 1,000,000 in-game days.
-- Does not intentionally modify the game's day counter.
-- Does not intentionally modify clock speed.
 
-Technical details
------------------
-The mod uses a native IL2CPP detour on
-Sons.Atmosphere.SeasonsManager.GetSeasonDurations.
+- Configurable Winter and skipped-season durations.
+- In-game RedLoader Mods configuration interface.
+- Natural light, medium and heavy snowfall.
+- Native day progression and sleeping.
+- Host-only multiplayer support.
+- Dedicated server and P2P multiplayer compatibility.
+- Improved winter synchronization when players reconnect.
+- Enable or disable EternalWinter in the Mods settings.
 
-The hook calls the original game method first, then overrides
-the returned season durations.
+Requirements
+
+- Sons of the Forest
+- RedLoader 0.8.6
 
 Installation
-------------
+
 1. Install RedLoader.
-2. Install EternalWinter in the RedLoader mods directory.
-3. Launch Sons of the Forest.
+2. Download EternalWinter from SOTF Mods (https://sotf-mods.com/mods/hydra/eternalwinter).
+3. Extract the downloaded archive into your game directory.
+4. Launch the game.
 
-Development
------------
-Build the project using:
+Multiplayer
 
-    dotnet build .\EternalWinter.csproj -v:minimal
+Only the host or dedicated server needs EternalWinter in the tested multiplayer configurations.
 
-The project targets .NET 6 and uses the game's RedLoader assemblies.
+Compatibility has been tested with a dedicated server and a Creative-mode P2P session with an unmodded joining player.
 
-Verification status
--------------------
-The native hook has successfully installed, and the override has
-executed according to Latest.log.
+Long-duration P2P behavior and every possible game configuration have not been independently verified.
 
-The actual in-game visual behavior and indefinite Winter persistence
-have not been independently verified.
+Configuration
+
+Open Options > Mods > EternalWinter.
+
+Disabling EternalWinter allows the native season and weather systems to resume. Existing snow may melt gradually.
 
 Credits
--------
-DetourKit and the native detour approach are adapted from Chronos
-by cyace84:
 
-https://github.com/Cyace84/sotf-chronos
+Native detouring and DetourKit are based on Chronos by cyace84.
 
-The original MIT LICENSE is included and preserved.
-The Winter-lock implementation is new code for EternalWinter.
+Author
+
+hydra
+
+- GitHub (https://github.com/hydra-b0t)
+- SOTF Mods Profile (https://sotf-mods.com/mods/hydra)

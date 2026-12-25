@@ -1,10 +1,10 @@
-﻿{
+{
   "id": "EternalWinter",
   "name": "EternalWinter",
   "author": "hydra",
-  "version": "1.0.0",
-  "description": "Keeps the in-game season in Winter without intentionally changing day progression or clock speed.",
+  "version": "2.1.0",
+  "description": "Keeps the in-game season in Winter. Includes configurable seasons, natural snowfall and host-only multiplayer support.",
   "loaderVersion": "0.8.6",
   "type": "Mod",
-  "platform": "Client"
+  "platform": "Universal"
 }

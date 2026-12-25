@@ -1,12 +1,17 @@
 # EternalWinter
 
-A Sons of the Forest mod that keeps the in-game season in Winter.
+Keep the world of Sons of the Forest in Winter, with natural weather and normal day progression.
 
 ## Features
 
-- Sets Spring, Summer and Autumn durations to 0.01 in-game days.
-- Sets Winter duration to 1,000,000 in-game days.
-- Does not intentionally modify the game's day counter or clock speed.
+- Configurable Winter and skipped-season durations.
+- In-game RedLoader Mods configuration interface.
+- Natural light, medium and heavy snowfall.
+- Native day progression and sleeping.
+- Host-only multiplayer support.
+- Dedicated server and P2P multiplayer compatibility.
+- Improved winter synchronization when players reconnect.
+- Enable or disable EternalWinter in the Mods settings.
 
 ## Requirements
 
@@ -17,19 +22,30 @@ A Sons of the Forest mod that keeps the in-game season in Winter.
 
 1. Install RedLoader.
 2. Download EternalWinter from [SOTF Mods](https://sotf-mods.com/mods/hydra/eternalwinter).
-3. Extract the downloaded archive.
-4. Place the mod files in the RedLoader Mods directory.
-5. Launch the game.
+3. Extract the downloaded archive into your game directory.
+4. Launch the game.
+
+## Multiplayer
+
+Only the host or dedicated server needs EternalWinter in the tested multiplayer configurations.
+
+Compatibility has been tested with a dedicated server and a Creative-mode P2P session with an unmodded joining player.
+
+Long-duration P2P behavior and every possible game configuration have not been independently verified.
+
+## Configuration
+
+Open Options > Mods > EternalWinter.
+
+Disabling EternalWinter allows the native season and weather systems to resume. Existing snow may melt gradually.
 
 ## Credits
 
-DetourKit and the native detour approach are adapted from [Chronos by cyace84](https://github.com/Cyace84/sotf-chronos).
-
-The original Chronos MIT license is included separately.
+Native detouring and DetourKit are based on Chronos by cyace84.
 
 ## Author
 
-**hydra**
+hydra
 
 - [GitHub](https://github.com/hydra-b0t)
-- [SOTF Mods Profile](https://sotf-mods.com/profile/hydra)
+- [SOTF Mods Profile](https://sotf-mods.com/mods/hydra)
